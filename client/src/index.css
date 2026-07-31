@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  @apply antialiased;
+}
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#071424;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(#0F4CDB,#14B8A6);
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#22D3EE;
+}
